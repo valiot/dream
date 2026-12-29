@@ -4,14 +4,14 @@
   "version": "0.0.1",
   "description": "The Dream Project",
   "dependencies": {
-    "handlebars": "^2.0.0-alpha.4",
+    "handlebars": "^4.7.10",
     "jio": "git+http://git.erp5.org/repos/jio.git",
     "renderjs": "git+http://git.erp5.org/repos/renderjs.git",
     "rsvp": "git+http://git.erp5.org/repos/rsvp.js.git",
     "uritemplate": "git+http://git.erp5.org/repos/uritemplate-js.git"
   },
   "devDependencies": {
-    "grunt": "~0.4.5",
+    "grunt": "~1.6.3",
     "grunt-cli": "~0.1.11",
     "grunt-contrib-concat": "~0.3.0",
     "grunt-contrib-copy": "~0.5.0",
